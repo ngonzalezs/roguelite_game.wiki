@@ -10,4 +10,4 @@
 
 **Además deberemos instalar las dependencias con este comando:  git submodule update --init --recursive.**
 
-** Y para finalizar seleccionaremos el kit: Visual Studio Community 2019 Release - amd64**
+**Y para finalizar seleccionaremos el kit: _Visual Studio Community 2019 Release - amd64_**
