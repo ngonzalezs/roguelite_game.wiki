@@ -1,6 +1,5 @@
 **Para empezar deberemos instalar Visual Studio Community 2019 que es la versión con la que esta probada,** 
-
-**Deberemos instalar todo lo que esta seleccionado para que funcione y muy importante instalar el paquete de idioma en ingles sino nos dará error.**
+**deberemos instalar todo lo que esta seleccionado para que funcione y muy importante instalar el paquete de idioma en ingles sino nos dará error.**
 
 ![](https://github.com/ngonzalezs/roguelite_game/blob/master/Imagenes%20Git/img1.png)
 
