@@ -1,1 +1,1 @@
-Welcome to the roguelite_game wiki!
+Bienvenidos al juego del roguelike_game BETA
