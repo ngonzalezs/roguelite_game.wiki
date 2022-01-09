@@ -8,6 +8,6 @@
 
 ![](https://github.com/ngonzalezs/roguelite_game/blob/master/Imagenes%20Git/img2.png)
 
-**Además deberemos instalar las dependencias para que nos funcione con este comando:  git submodule update --init --recursive.**
+**Además deberemos instalar las dependencias con este comando:  git submodule update --init --recursive.**
 
 ** Y para finalizar seleccionaremos el kit: Visual Studio Community 2019 Release - amd64**
