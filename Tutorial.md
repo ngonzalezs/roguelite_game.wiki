@@ -10,6 +10,7 @@
 **Nuestro personaje es el "@" y lo podremos mover con las flechitas del teclado , el objetivo del juego es intentar sobrevivir matando a todos los enemigos posibles.**
 
 **Además nuestro personaje tendrá un campo de visión limitado identificado de color amarillo y lo que no ve el personaje se verá representado en azul.**
+
 ![](https://github.com/ngonzalezs/roguelite_game/blob/master/Imagenes%20Git/imagen2.png)
 
 **Cuando un enemigo se nos acerca nos dañara haciendo unos puntos de daño a nuestro personaje y viceversa como podremos ver.**
